@@ -3,6 +3,7 @@ dist/
 **/node_modules/
 **/dist/
 *.oplui
+!theme-examples/**/*.oplui
 .DS_Store
 Thumbs.db
 *.log
