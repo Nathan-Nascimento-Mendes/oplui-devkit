@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "jsx": "react-jsx",
+    "jsxImportSource": "oplui",
+    "baseUrl": ".",
+    "paths": {
+      "oplui": ["../../dist/sdk/index.d.ts"],
+      "oplui/jsx-runtime": ["../../dist/sdk/jsx-runtime.d.ts"],
+      "oplui/jsx-dev-runtime": ["../../dist/sdk/jsx-runtime.d.ts"]
+    },
+    "strict": true,
+    "noEmit": true
+  },
+  "include": ["./**/*.ts", "./**/*.tsx"]
+}

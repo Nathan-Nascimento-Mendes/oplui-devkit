@@ -1,0 +1,9 @@
+{
+  "name": "starter-oplui-theme",
+  "private": true,
+  "scripts": {
+    "dev": "node ../../dist/cli.js dev .",
+    "build": "node ../../dist/cli.js build .",
+    "inspect": "node ../../dist/cli.js inspect ./dist/theme.oplui"
+  }
+}

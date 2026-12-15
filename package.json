@@ -1,0 +1,13 @@
+{
+  "name": "oplui-devkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TypeScript/TSX compiler, SDK, and interactive documentation for building modern React Native-style themes (theme.oplui) for Open PS2 Loader.",
+  "scripts": {
+    "install:all": "npm --prefix packages/compiler install && npm --prefix apps/docs install",
+    "build:compiler": "npm --prefix packages/compiler run build",
+    "build:docs": "npm --prefix apps/docs run build",
+    "dev:docs": "npm --prefix apps/docs run dev",
+    "build": "npm run build:compiler && npm run build:docs"
+  }
+}
